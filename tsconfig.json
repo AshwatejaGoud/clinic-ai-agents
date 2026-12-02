@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ES2020",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "rootDir": "frontend/src",
+    "outDir": "static/app",
+    "strict": true,
+    "noImplicitAny": false,
+    "skipLibCheck": true,
+    "removeComments": false
+  },
+  "include": ["frontend/src/**/*.ts"]
+}

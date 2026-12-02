@@ -1,0 +1,12 @@
+{
+  "name": "clinic-ai-team-dashboard",
+  "private": true,
+  "description": "TypeScript dashboard for the Clinic AI Team (compiled output is committed in static/js)",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "watch": "tsc -p tsconfig.json --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}
