@@ -1,5 +1,7 @@
 # Clinic AI Team — Multi-Agent AI Infrastructure for Clinics
 
+**🔴 Live demo:** https://clinic-ai-agents.onrender.com
+
 A working prototype of the AI layer behind **ASVIAN** ([asvian.co/ai-agents](https://asvian.co/ai-agents)): ten specialist AI agents that share one **Clinic Brain** and run a clinic's front office across WhatsApp, Instagram, Facebook, SMS, email and website chat.
 
 **Stack:** Python 3.11+ · FastAPI · Gemini (LLM function calling + embeddings) · RAG · NLP (Naive Bayes intent classifier, entity extraction, sentiment) · SQL (SQLite → PostgreSQL) · event-driven agents · Server-Sent Events · TypeScript dashboard · Docker · Cloud Run
