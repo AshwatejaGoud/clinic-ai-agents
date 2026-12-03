@@ -1,6 +1,6 @@
 # Clinic AI Team — Multi-Agent AI Infrastructure for Clinics
 
-**🔴 Live demo:** https://clinic-ai-agents.onrender.com
+**🔴 Live demo:** https://clinic-ai-agents-qgux.onrender.com
 
 A working prototype of the AI layer behind **ASVIAN** ([asvian.co/ai-agents](https://asvian.co/ai-agents)): ten specialist AI agents that share one **Clinic Brain** and run a clinic's front office across WhatsApp, Instagram, Facebook, SMS, email and website chat.
 
